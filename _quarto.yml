@@ -1,0 +1,25 @@
+project:
+  type: website
+  resources:
+    - data/**
+
+website:
+  title: "MSATA"
+  navbar:
+    left:
+      - href: index.qmd
+        text: Home
+      - href: download.qmd
+        text: Download
+      - href: contact.qmd
+        text: Contact
+    right:
+      - icon: github
+        href: https://github.com/BioNomad/msata
+        aria-label: GitHub
+
+
+format:
+  html:
+    theme: cosmo
+    toc: false

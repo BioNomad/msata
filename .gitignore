@@ -1,0 +1,39 @@
+# R / RStudio
+.Rproj.user/
+.Rhistory
+.RData
+.Ruserdata
+.httr-oauth
+*.Rproj
+*.Rcheck/
+rsconnect/
+
+# R data objects (large, rebuilt by scripts/src)
+*.rds
+*.RData
+*.rda
+*.rdata
+
+
+# OS / editor junk
+.DS_Store
+desktop.ini
+Thumbs.db
+*.swp
+
+# Generated helper files
+scripts/combined_file.txt
+
+# Raw data
+data/*
+results/*
+
+# quarto
+.quarto/*
+
+# GEO downloads
+*.soft.gz
+*_series_matrix.txt.gz
+*.CEL
+*.CEL.gz
+*_RAW.tar

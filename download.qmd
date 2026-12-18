@@ -1,0 +1,54 @@
+---
+title: "Download"
+toc: true
+---
+
+# Download Data
+[Microarray](path/to/your-file.csv){.btn .btn-primary .rounded-pill download="custom-filename.csv" style="background-color: #212738; border-color: #212738; color: #ffffff;"}
+
+[Bulk RNA-seq](path/to/your-file.csv){.btn .btn-primary .rounded-pill download="custom-filename.csv" style="background-color: #212738; border-color: #212738; color: #ffffff;"}
+
+[snRNA-seq](path/to/your-file.csv){.btn .btn-primary .rounded-pill download="custom-filename.csv" style="background-color: #212738; border-color: #212738; color: #ffffff;"}
+
+## Original Data
+
+### Microarray/Bulk RNA-seq
+
+Original microarray and bulk RNA-seq data can be found at the following GEO accession codes:
+
+- [GSE18123](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE18123)
+- [GSE123302](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE123302)
+- [GSE87847](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE87847)
+- [GSE6575](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE6575)
+- [GSE148450](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE148450)
+- [GSE37772](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE37772)
+- [GSE42133](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE42133)
+- [GSE25507](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE25507)
+- [GSE111175](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE111175)
+- [GSE15402](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE15402)
+- [GSE26415](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE26415)
+- [GSE65106](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE65106)
+- [GSE28521](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE28521)
+- [GSE102741](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE102741)
+- [GSE140702](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE140702)
+- [GSE178205](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE178205)
+- [GSE211154](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE211154)
+- [GSE212645](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE212645)
+- [GSE236761](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE236761)
+- [GSE124308](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE124308)
+- [GSE61476](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE61476)
+- [GSE143155](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE143155)
+- [GSE200851](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE200851)
+- [GSE142670](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE142670)
+- [GSE142174](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE142174)
+
+### snRNA-seq
+
+Original snRNA-seq data can be found at the [UCSC Cell Browswer](https://cells.ucsc.edu/):
+
+- [Velmeshev et al. 2019](https://cells.ucsc.edu/)
+
+- [Jourdan et al. 2023](https://cells.ucsc.edu/)
+
+- [Wamsley et al. 2024](https://cells.ucsc.edu/)
+

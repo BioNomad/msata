@@ -1,0 +1,37 @@
+[
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "MSATA",
+    "section": "",
+    "text": "A multi-scale autism spectrum disorder (ASD) transcriptomic atlas (MSATA) of bulk and single-nuclei transcriptomic data from 27 studies."
+  },
+  {
+    "objectID": "explorer.html",
+    "href": "explorer.html",
+    "title": "Gene explorer",
+    "section": "",
+    "text": "Type a gene symbol to see its expression across tissues, cell types, and developmental stages. Dot colour is mean expression and dot size is the percent of cells (or samples) expressing the gene.\n\nindex = FileAttachment(\"data/gene_index.json\").json()\nstageOrder = FileAttachment(\"data/stage_order.json\").json()\ntissues = FileAttachment(\"data/tissues.json\").json()\ngeneNames = index.map(d =&gt; d.gene)\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nviewof geneInput = Inputs.text({\n  label: \"Gene\",\n  placeholder: \"e.g. SHANK3\",\n  value: \"SHANK3\",\n  datalist: geneNames,\n  submit: false\n})\n\nviewof tissueChoice = Inputs.select([\"All\", ...tissues], {\n  label: \"Tissue\"\n})\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\ngene = geneInput.trim().toUpperCase()\ngeneInfo = index.find(d =&gt; d.gene === gene)\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\ngeneInfo\n  ? md`**${gene}** is in the **${geneInfo.cluster}** cluster.`\n  : md`*Gene not found. Check the symbol and try again.*`\n\n\n\n\n\n\n\nraw = geneInfo\n  ? await d3.json(`data/genes/${gene}.json`)\n  : []\n\ndata = raw.filter(d =&gt; tissueChoice === \"All\" || d.tissue === tissueChoice)\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\ndata.length === 0\n  ? html`&lt;p&gt;&lt;/p&gt;`\n  : Plot.plot({\n      width: 900,\n      height: 140 + 28 * new Set(data.map(d =&gt; d.cell_type)).size,\n      marginLeft: 150,\n      marginBottom: 50,\n      grid: true,\n      x: {\n        domain: stageOrder,\n        label: \"Developmental stage\"\n      },\n      y: {\n        label: null\n      },\n      r: {\n        range: [2, 12],\n        domain: [0, 100]\n      },\n      color: {\n        scheme: \"viridis\",\n        legend: true,\n        label: \"Mean expression\"\n      },\n      facet: {\n        data: data,\n        y: \"tissue\"\n      },\n      marks: [\n        Plot.dot(data, {\n          x: \"stage\",\n          y: \"cell_type\",\n          r: \"pct_expressed\",\n          fill: \"mean_expr\",\n          stroke: \"black\",\n          strokeWidth: 0.3,\n          channels: {\n            Tissue: \"tissue\"\n          },\n          tip: true\n        })\n      ]\n    })\n\n\n\n\n\n\n\nInputs.table(data, {\n  columns: [\"tissue\", \"cell_type\", \"stage\", \"mean_expr\", \"pct_expressed\"],\n  header: {\n    tissue: \"Tissue\",\n    cell_type: \"Cell type\",\n    stage: \"Stage\",\n    mean_expr: \"Mean expression\",\n    pct_expressed: \"% expressed\"\n  },\n  rows: 10\n})"
+  },
+  {
+    "objectID": "download.html",
+    "href": "download.html",
+    "title": "Download",
+    "section": "",
+    "text": "Microarray\nBulk RNA-seq\nsnRNA-seq\n\n\n\n\nOriginal microarray and bulk RNA-seq data can be found at the following GEO accession codes:\n\nGSE18123\nGSE123302\nGSE87847\nGSE6575\nGSE148450\nGSE37772\nGSE42133\nGSE25507\nGSE111175\nGSE15402\nGSE26415\nGSE65106\nGSE28521\nGSE102741\nGSE140702\nGSE178205\nGSE211154\nGSE212645\nGSE236761\nGSE124308\nGSE61476\nGSE143155\nGSE200851\nGSE142670\nGSE142174\n\n\n\n\nOriginal snRNA-seq data can be found at the UCSC Cell Browswer:\n\nVelmeshev et al. 2019\nJourdan et al. 2023\nWamsley et al. 2024"
+  },
+  {
+    "objectID": "contact.html",
+    "href": "contact.html",
+    "title": "Contact",
+    "section": "",
+    "text": "Please direct all questions to either:\n\nJason Laird, PhD, MSc: jasonlaird5353@gmail.com\nAlexandra Maertens, PhD: amaerte1@jhu.edu"
+  },
+  {
+    "objectID": "download.html#original-data",
+    "href": "download.html#original-data",
+    "title": "Download",
+    "section": "",
+    "text": "Original microarray and bulk RNA-seq data can be found at the following GEO accession codes:\n\nGSE18123\nGSE123302\nGSE87847\nGSE6575\nGSE148450\nGSE37772\nGSE42133\nGSE25507\nGSE111175\nGSE15402\nGSE26415\nGSE65106\nGSE28521\nGSE102741\nGSE140702\nGSE178205\nGSE211154\nGSE212645\nGSE236761\nGSE124308\nGSE61476\nGSE143155\nGSE200851\nGSE142670\nGSE142174\n\n\n\n\nOriginal snRNA-seq data can be found at the UCSC Cell Browswer:\n\nVelmeshev et al. 2019\nJourdan et al. 2023\nWamsley et al. 2024"
+  }
+]
