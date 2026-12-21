@@ -1,0 +1,29 @@
+study,n_samples,tissue,tissue_group,diagnoses,ASD,TD,NonTD,ASDMO,TDMO,NonTDMO,modality,ASD_LPS,ASD_LTA,ASD_NT,PDDNOS_LPS,PDDNOS_LTA,PDDNOS_NT,TD_LPS,TD_LTA,TD_NT,ASD_15q11_13,ASD_16p11_2_del,ASD_16p11_2_dup
+Alter et al. 2011,146,Lymphocytes,Blood / immune,"TD, ASD",82,64,NA,NA,NA,NA,Microarray,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Gazestani et al. 2019,141,Leukocyte,Blood / immune,"TD, NonTD, ASD",37,76,28,NA,NA,NA,Microarray,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Gregg et al. 2008,56,Blood,Blood / immune,"ASD, TD, NonTD",35,12,9,NA,NA,NA,Microarray,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Hu et al. 2009,116,lymphoblastoid cell line,Somatic cell lines,"TD, ASD",87,29,NA,NA,NA,NA,Microarray,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Kong et al. 2012,285,Blood,Blood / immune,"ASD, TD",170,115,NA,NA,NA,NA,Microarray,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Kuwano et al. 2011,84,Leukocyte,Blood / immune,"ASD, TD, ASDMO, TDMO",21,21,NA,21,21,NA,Microarray,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Liu et al. 2017,59,"Fibroblast, hESC, iPSC, iPSC-Derived NPC, iPSC-Derived Neuron","Somatic cell lines, Pluripotent stem cells, Brain: in vitro neural","ASD, TD",21,38,NA,NA,NA,NA,Microarray,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Luo et al. 2012,439,Lymphoblast Cell Line,Somatic cell lines,"ASD, TD",233,206,NA,NA,NA,NA,Microarray,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Mordaunt et al. 2019,224,Cord Blood,Blood / immune,"ASD, NonTD, TD",53,91,80,NA,NA,NA,Microarray,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Pramparo et al. 2015,147,Leukocyte,Blood / immune,"ASD, TD",91,56,NA,NA,NA,NA,Microarray,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Voineagu et al. 2011,79,"Cerebellum, Frontal Cortex, Temporal Cortex",Brain: postmortem,"ASD, TD",39,40,NA,NA,NA,NA,Microarray,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Walker et al. 2016,93,"Colon, Blood, Terminal Ileum","Digestive, Blood / immune","ASD, TD",45,48,NA,NA,NA,NA,Microarray,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Zhu et al. 2021,214,Maternal Blood,Blood / immune,"ASDMO, NonTDMO, TDMO",NA,NA,NA,56,103,55,Microarray,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Aksoylu et al. 2023,19,"Polysomal RNA Cortex BA19, Cortex BA19",Brain: postmortem,"ASD, TD",12,7,NA,NA,NA,NA,Bulk RNA-seq,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Baldwin et al. 2020,30,"iPSC-Derived Neuron, Fibroblast","Brain: in vitro neural, Somatic cell lines",ASD,30,NA,NA,NA,NA,NA,Bulk RNA-seq,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Brandenburg et al. 2022,39,Cerebellar Purkinje Cells,Brain: postmortem,"ASD, TD",20,19,NA,NA,NA,NA,Bulk RNA-seq,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Dykxhoorn et al. 2018,22,iPSC-Derived Neuron,Brain: in vitro neural,"ASD, TD",12,10,NA,NA,NA,NA,Bulk RNA-seq,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Griesi-Oliveira et al. 2021,52,"iPSC-Derived NPC, iPSC-Derived Neuron",Brain: in vitro neural,"ASD, TD",28,24,NA,NA,NA,NA,Bulk RNA-seq,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Hughes et al. 2022,125,Monocytes,Blood / immune,"ASD_LPS, ASD_LTA, TD_LPS, TD_LTA, TD_NT, ASD_NT, PDDNOS_LPS, PDDNOS_LTA, PDDNOS_NT",NA,NA,NA,NA,NA,NA,Bulk RNA-seq,17,12,15,8,5,8,21,19,20,NA,NA,NA
+Lim et al. 2022,61,Cerebral Organoids,Brain: organoids,"TD, ASD_15q11_13, ASD_16p11_2_del",NA,29,NA,NA,NA,NA,Bulk RNA-seq,NA,NA,NA,NA,NA,NA,NA,NA,NA,12,20,NA
+Mariani et al. 2015,45,iPSC-Derived NPC,Brain: in vitro neural,"ASD, TD",18,27,NA,NA,NA,NA,Bulk RNA-seq,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Tomaiuolo et al. 2023,39,Blood,Blood / immune,"ASD, TD",20,19,NA,NA,NA,NA,Bulk RNA-seq,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Urresti et al. 2021,108,"iPSCs, 1M Cerebral Organoids, 3M Cerebral Organoids","Pluripotent stem cells, Brain: organoids","TD, ASD_16p11_2_del, ASD_16p11_2_dup",NA,36,NA,NA,NA,NA,Bulk RNA-seq,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,36,36
+Wright et al. 2017,52,Dorsolateral Prefrontal Cortex,Brain: postmortem,"TD, ASD",13,39,NA,NA,NA,NA,Bulk RNA-seq,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Zhu et al. 2022,21,"Cortex BA9, Cortex BA19",Brain: postmortem,"ASD, TD",11,10,NA,NA,NA,NA,Bulk RNA-seq,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Velmeshev et al. 2019,31,"ACC, PFC",NA,"TD, ASD",15,16,NA,NA,NA,NA,snRNA-seq,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Wamsley et al. 2024,60,"PMC/pMC, PFC",NA,"TD, ASD",31,29,NA,NA,NA,NA,snRNA-seq,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Jourdon et al. 2023,10,Organoid,NA,"TD, ASD",5,5,NA,NA,NA,NA,snRNA-seq,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA

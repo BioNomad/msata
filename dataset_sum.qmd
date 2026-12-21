@@ -1,0 +1,28 @@
+---
+title: "Dataset Summary"
+execute:
+  echo: false
+  warning: false
+  message: false
+---
+
+
+```{r}
+#| echo: false
+#| message: false
+
+readr::read_csv("img/datasets.csv") |>
+  DT::datatable(
+    filter = "top",
+    rownames = FALSE,
+    extensions = "Buttons",
+    options = list(
+      pageLength = 10,
+      dom = "Bfrtip",
+      buttons = list(
+        list(extend = "csv", text = "Download CSV", filename = "datasets"),
+        list(extend = "excel", text = "Download Excel", filename = "datasets")
+      )
+    )
+  )
+```

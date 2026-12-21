@@ -1,7 +1,5 @@
 project:
   type: website
-  resources:
-    - data/**
 
 website:
   title: "MSATA"
@@ -11,6 +9,8 @@ website:
         text: Home
       - href: download.qmd
         text: Download
+      - href: dataset_sum.qmd
+        text: Dataset Summary
       - href: contact.qmd
         text: Contact
     right:
